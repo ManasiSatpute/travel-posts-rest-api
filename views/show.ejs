@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post in Detail</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <a href="/posts" class="link">← Back to Posts</a>
+
+    <p class="subtitle">Explore the journey shared by our traveler.</p>
+
+    <div class="post">
+
+        <h3 class="user"> <%= post.username %></h3>
+
+        <span class="badge"> Travel Experience</span>
+
+        <h4 class="content"><%= post.content %></h4>
+
+        <img class="image" src="<%= post.image %>" alt="Travel Image">
+
+        <p class="caption">Captured during the journey.</p>
+
+        <div class="actions">
+            <a href="/posts/<%= post.id %>/edit" class="link">Edit</a>
+
+            <form method="POST" action="/posts/<%= post.id %>?_method=DELETE">
+                <button class="link">Delete</button>
+            </form>
+        </div>
+
+    </div>
+
+</body>
+</html>

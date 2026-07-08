@@ -1,0 +1,5 @@
+#Dependencies
+node_modules/
+
+# macOS files
+.DS_Store
